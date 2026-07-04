@@ -50,4 +50,5 @@ Este notebook realiza un proceso completo de limpieza, imputación, transformaci
 - Richard Tejena Moreira
 - Israel Anrango Morales
 
+![Reporte de calidad de datos](reporte_calidad_datos.png)
  
